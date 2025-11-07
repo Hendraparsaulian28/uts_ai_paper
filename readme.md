@@ -1,3 +1,5 @@
+## UTS KECERDASAN BUATAN
+## Kelompok 9 (Hendra Parsaulian, Rafif Isdarufa Athallah, Yudha Purnama Putra)
 # 🧠 Klasifikasi Ujaran Kebencian di Media Sosial Menggunakan Naïve Bayes dan TF-IDF
 
 ## 📄 Deskripsi
